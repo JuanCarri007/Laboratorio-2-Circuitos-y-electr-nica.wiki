@@ -15,6 +15,7 @@
 <div align="center">
 
 ![Teorema de máxima potencia](https://user-images.githubusercontent.com/71296301/191620610-323e18b3-a748-493f-83f3-7279343583ed.png)
+<p>Figura 2: Teorema de máxima transferencia de potencia</p>
 </div>
 <h2>Referencias</h2>
 <ul>[1] C. Alexander y M. Sadiku, Fundamentos de circuitos eléctricos, 5a ed. McGraw Hill, 2013.</ul>
