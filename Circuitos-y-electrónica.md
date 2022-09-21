@@ -10,7 +10,7 @@
 
 ![Thévenin](https://user-images.githubusercontent.com/71296301/191619016-8649b978-06d3-4165-9a3e-966a58c99b61.png)
 <p>Figura 1: Teorema de Thévenin</p>
-<div>
+</div>
 <h2>Referencias</h2>
 <ul>[1] C. Alexander y M. Sadiku, Fundamentos de circuitos eléctricos, 5a ed. McGraw Hill, 2013.</ul>
 <ul>[2] J.M.A López King, "Práctica No 2. Superposición, teorema de Thévenin y teorema de máxima transferencia de potencia y circuitos de primer orden RC"</ul>
