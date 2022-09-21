@@ -6,8 +6,10 @@
     <p>Además de los términos de carga, corriente eléctrica, tensión y potencia desarrollados previamente en el laboratorio #1, los términos que se introducen en esta práctica son:<p>
             <ul>Principio de superposición: Se establece que, dado un circuito con fuentes múltiples fuentes independientes, la tensión a través de un elemento es igual a la suma de todas las tensiones individuales debidas a cada fuente al actuar por separado.[1]</ul>
             <ul>Teorema de Thévenin: Se establece que, un circuito lineal de dos terminales puede reemplazarse por un circuito equivalente, que consta de una fuente de tensión Vth en serie con un resistor Rth, donde VTh es la tensión de circuito abierto en las terminales y RTh es la entrada o resistencia equivalente en las terminales cuando las fuentes independientes se apagan.[1]</ul>
+<div align="center">
 
 ![Thévenin](https://user-images.githubusercontent.com/71296301/191619016-8649b978-06d3-4165-9a3e-966a58c99b61.png)
+<div>
 <h2>Referencias</h2>
 <ul>[1] C. Alexander y M. Sadiku, Fundamentos de circuitos eléctricos, 5a ed. McGraw Hill, 2013.</ul>
 <ul>[2] J.M.A López King, "Práctica No 2. Superposición, teorema de Thévenin y teorema de máxima transferencia de potencia y circuitos de primer orden RC"</ul>
