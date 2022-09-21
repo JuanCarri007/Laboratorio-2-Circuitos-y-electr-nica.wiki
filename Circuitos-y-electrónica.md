@@ -17,6 +17,7 @@
 ![Teorema de máxima potencia](https://user-images.githubusercontent.com/71296301/191620610-323e18b3-a748-493f-83f3-7279343583ed.png)
 <p>Figura 2: Teorema de máxima transferencia de potencia</p>
 </div>
+            <ul>Circuito de primer orden: Se caracteriza debido a que este es una ecuación diferencial de primer orden. [1]</ul>
 <h2>Referencias</h2>
 <ul>[1] C. Alexander y M. Sadiku, Fundamentos de circuitos eléctricos, 5a ed. McGraw Hill, 2013.</ul>
 <ul>[2] J.M.A López King, "Práctica No 2. Superposición, teorema de Thévenin y teorema de máxima transferencia de potencia y circuitos de primer orden RC"</ul>
