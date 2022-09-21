@@ -4,12 +4,17 @@
              <p>El presente informe de laboratorio tiene como objetivo explicar el proceso desarrollado durante el laboratorio 2: Superposición, teorema de Thévenin y teorema de máxima transferencia de potencia y circuitos de primer orden RC<p> 
 <h2>Marco teórico</h2>
     <p>Además de los términos de carga, corriente eléctrica, tensión y potencia desarrollados previamente en el laboratorio #1, los términos que se introducen en esta práctica son:<p>
-            <ul>Principio de superposición: Se establece que, dado un circuito con fuentes múltiples fuentes independientes, la tensión a través de un elemento es igual a la suma de todas las tensiones individuales debidas a cada fuente al actuar por separado.[1]</ul>
-            <ul>Teorema de Thévenin: Se establece que, un circuito lineal de dos terminales puede reemplazarse por un circuito equivalente, que consta de una fuente de tensión Vth en serie con un resistor Rth, donde VTh es la tensión de circuito abierto en las terminales y RTh es la entrada o resistencia equivalente en las terminales cuando las fuentes independientes se apagan.[1]</ul>
+            <ul>Principio de superposición: Se establece que, dado un circuito con fuentes múltiples fuentes independientes, la tensión a través de un elemento es igual a la suma de todas las tensiones individuales debidas a cada fuente al actuar por separado. [1]</ul>
+            <ul>Teorema de Thévenin: Se establece que, un circuito lineal de dos terminales puede reemplazarse por un circuito equivalente, que consta de una fuente de tensión Vth en serie con un resistor Rth, donde VTh es la tensión de circuito abierto en las terminales y RTh es la entrada o resistencia equivalente en las terminales cuando las fuentes independientes se apagan. [1]</ul>
 <div align="center">
 
 ![Thévenin](https://user-images.githubusercontent.com/71296301/191619016-8649b978-06d3-4165-9a3e-966a58c99b61.png)
 <p>Figura 1: Teorema de Thévenin</p>
+</div>
+            <ul>Máxima transferencia de potencia: Este teorema establece que, una fuente suministra la máxima potencia a la carga Rl cuando Rl es igual a la resistencia de Thévenin en las terminales de la carga. [1]</ul>
+<div align="center">
+
+![Teorema de máxima potencia](https://user-images.githubusercontent.com/71296301/191620610-323e18b3-a748-493f-83f3-7279343583ed.png)
 </div>
 <h2>Referencias</h2>
 <ul>[1] C. Alexander y M. Sadiku, Fundamentos de circuitos eléctricos, 5a ed. McGraw Hill, 2013.</ul>
