@@ -9,7 +9,7 @@
 <div align="center">
 
 ![Thévenin](https://user-images.githubusercontent.com/71296301/191619016-8649b978-06d3-4165-9a3e-966a58c99b61.png)
-<p>Teorema de Thévenin</p>
+<p>Figura 1: Teorema de Thévenin</p>
 <div>
 <h2>Referencias</h2>
 <ul>[1] C. Alexander y M. Sadiku, Fundamentos de circuitos eléctricos, 5a ed. McGraw Hill, 2013.</ul>
