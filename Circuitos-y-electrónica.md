@@ -178,7 +178,7 @@
             <h2>Conclusiones y retos</h2>
             <ul>Durante la realización del experimento se pudo concluir que, en contrario a lo discutido durante la 
                 simulación, los resultados experimentales tuvieron relación a los resultados dados por la simulación. Por lo que, se puede concluir que, la validación de resultados por medio de la simulación se considera un éxito.</ul>
-<p>Los errores de las resistencias medidas se encuentran dentro del rango de tolerancia de las mismas. Por lo cual podemos verificar la calidad de las mismas, sin superar si quiera el 2% de error del 5% de tolerancia dado por los fabricantes.<p>
+<ul>Los errores de las resistencias medidas se encuentran dentro del rango de tolerancia de las mismas. Por lo cual podemos verificar la calidad de las mismas, sin superar si quiera el 2% de error del 5% de tolerancia dado por los fabricantes.</ul>
 <h2>Referencias</h2>
 <ul>[1] C. Alexander y M. Sadiku, Fundamentos de circuitos eléctricos, 5a ed. McGraw Hill, 2013.</ul>
 <ul>[2] J.M.A López King, "Práctica No 2. Superposición, teorema de Thévenin y teorema de máxima transferencia de potencia y circuitos de primer orden RC"</ul>
