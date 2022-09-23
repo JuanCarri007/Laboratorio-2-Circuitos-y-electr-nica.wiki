@@ -25,12 +25,14 @@
 </div>
 <h2>Parte 1: Determine teóricamente utilizando el teorema de superposición</h2>
 <h3>Fuente de 10 V</h3>
+<div align="center">
 
 ![1111](https://user-images.githubusercontent.com/71296301/191984087-a1ebb672-8e33-4803-bc96-c92ab766e139.SVG)
 
 ![image](https://user-images.githubusercontent.com/71296301/191983452-4b2ce9ff-40b4-438b-a53a-955b13ba4a5b.png)
 
 ![image](https://user-images.githubusercontent.com/71296301/191978531-7f54cbf9-ac3b-46a3-8dd2-a779662b0b03.png)
+</div>
 <h2>Parte 2: Validación de resultados por medio de Proteus empleando el teorema de superposición</h2>
             <h3>Corrientes y voltajes de los elementos resistivos</h3>
             <h3>Corrientes de los elementos</h3>
