@@ -85,6 +85,12 @@
 
 ![Voltaje de Thévenin](https://user-images.githubusercontent.com/71296301/191880482-cc0b34f0-4eda-401e-975f-ecf73a9a11d9.SVG)
 </div>
+<div align="center">
+         <h1>Circuito 3</h1>
+</div>
+           <h2>Parte 1: Determine teóricamente</h2>
+           <h2>Parte 2: Valide su resultado por simulación</h2>
+           <h2>Parte 3: Valide su resultado por experimentación</h2>
 <h2>Referencias</h2>
 <ul>[1] C. Alexander y M. Sadiku, Fundamentos de circuitos eléctricos, 5a ed. McGraw Hill, 2013.</ul>
 <ul>[2] J.M.A López King, "Práctica No 2. Superposición, teorema de Thévenin y teorema de máxima transferencia de potencia y circuitos de primer orden RC"</ul>
