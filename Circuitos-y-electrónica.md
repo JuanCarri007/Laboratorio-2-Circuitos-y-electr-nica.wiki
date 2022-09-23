@@ -46,6 +46,17 @@
 
 ![2](https://user-images.githubusercontent.com/71296301/191878655-5963fd7c-9d39-4c33-93f5-790aa4e581f9.SVG)
 </div>
+             <h3>Potencia absorbida por cada uno de los elementos resistivos</h3>
+               <h4>Potencia con la fuente de 10V</h4>
+<div align="center">
+
+![Potencia circuito 1 1](https://user-images.githubusercontent.com/71296301/191879132-c7cb3ffa-6e24-4df2-b555-917d5ffe5363.SVG)
+</div>
+               <h4>Potencia con la fuente de 8V</h4>
+<div align="center">
+
+![Potencia circuito 1 2](https://user-images.githubusercontent.com/71296301/191879254-9db47428-966d-47a2-b0ed-31c0f4b68810.SVG)
+</div>
 <h2>Referencias</h2>
 <ul>[1] C. Alexander y M. Sadiku, Fundamentos de circuitos eléctricos, 5a ed. McGraw Hill, 2013.</ul>
 <ul>[2] J.M.A López King, "Práctica No 2. Superposición, teorema de Thévenin y teorema de máxima transferencia de potencia y circuitos de primer orden RC"</ul>
