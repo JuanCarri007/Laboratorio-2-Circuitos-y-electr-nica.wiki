@@ -180,6 +180,7 @@
             <p>Durante la elaboración de la práctica 2 de laboratorio, se pudo analizar las siguientes cosas.<p>
               <ul>Se puede evidenciar que, en la parte práctica y en la simulación de los circuitos realizados, se llega a la hipótesis que, el resultado nos brinda una relación bastante aproximada a la realidad.</ul>
               <ul>Se realizó una discusión de acuerdo a qué tanto podría ser el porcentaje de erros en comparación de lo que se podría evidenciar durante la práctica experimental, por lo que, se llegó a la hipótesis que el porcentaje se encontraría en el rango entre 8% y 10%, esto se debería a que la fuente de voltaje no brinda 5V constante, si no que tiene una varianza de +-0.1 V. Además de esto, también cabe resaltar que se puede presentar errores mínimos en la medición en relación a la variación de la fuente, estado de la protoboard, manipulación de las resistencias por las manos.</ul>
+       <ul>Dada la carga del capacitor usado durante el proceso de elaboración del circuito 3, el tiempo de descarga que este presentaba, se evidenció que, el tiempo de descarga que este presentaba era bastante extenso.</ul>
             <h2>Conclusiones</h2>
             <ul>Durante la realización del experimento se pudo concluir que, en contrario a lo discutido durante la 
                 simulación, los resultados experimentales tuvieron relación a los resultados dados por la simulación. Por lo que, se puede concluir que, la validación de resultados por medio de la simulación se considera un éxito.</ul>
