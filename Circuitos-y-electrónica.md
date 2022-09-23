@@ -37,6 +37,11 @@
 
 ![Voltaje 2 1](https://user-images.githubusercontent.com/71296301/191878233-9a5499c4-174a-4dab-837e-f6ac7c5df878.SVG)
 </div>
+               <h4>Corrientes con las dos fuentes</h4>
+<div align="center">
+
+![Circuito 1 completo](https://user-images.githubusercontent.com/71296301/191892091-0b041eb3-66f7-4275-b723-011075be4a8d.SVG)
+</div>
              <h3>Voltajes de los elementos</h3>
                <h4>Voltaje de 10V</h4>
 <div align="center">
