@@ -53,6 +53,11 @@
 
 ![2](https://user-images.githubusercontent.com/71296301/191878655-5963fd7c-9d39-4c33-93f5-790aa4e581f9.SVG)
 </div>
+               <h4>Voltajes con las dos fuentes</h4>
+<div align="center">
+
+![Circuito 1 completo 2](https://user-images.githubusercontent.com/71296301/191892617-24740d3f-1d1d-4e93-a0b4-d747ffb71b40.SVG)
+</div>
              <h3>Potencia absorbida por cada uno de los elementos resistivos</h3>
                <h4>Potencia con la fuente de 10V</h4>
 <div align="center">
