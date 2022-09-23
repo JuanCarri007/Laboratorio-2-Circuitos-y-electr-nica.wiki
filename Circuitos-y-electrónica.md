@@ -119,6 +119,13 @@
 ![Circuito 3](https://user-images.githubusercontent.com/71296301/191882761-98b43647-f94c-4a50-8914-14ba8c46c652.SVG)
 </div>
            <h2>Parte 3: Valide su resultado por experimentación</h2>
+            <h2>Discusión</h2>
+            <p>Durante la elaboración de la práctica 2 de laboratorio, se pudo analizar las siguientes cosas.<p>
+              <ul>Se puede evidenciar que, tanto en la parte práctica como en la simulación de los circuitos realizados, se llega a la hipótesis que, tanto </ul>
+            <h2>Conclusiones y retos</h2>
+            <p>Durante la realización del experimento se pudo concluir que en contrario a lo discutido durante la 
+                simulación, los resultados experimentales no fueron tan disparejos al contrario no se llegó en ningún momento al intervalo nombrado durante la discusión, llegando a tener en su mayoría de datos, un error porcentual entre 0% y 7%.<p>
+<p>Los errores de las resistencias medidas se encuentran dentro del rango de tolerancia de las mismas. Por lo cual podemos verificar la calidad de las mismas, sin superar si quiera el 2% de error del 5% de tolerancia dado por los fabricantes.<p>
 <h2>Referencias</h2>
 <ul>[1] C. Alexander y M. Sadiku, Fundamentos de circuitos eléctricos, 5a ed. McGraw Hill, 2013.</ul>
 <ul>[2] J.M.A López King, "Práctica No 2. Superposición, teorema de Thévenin y teorema de máxima transferencia de potencia y circuitos de primer orden RC"</ul>
