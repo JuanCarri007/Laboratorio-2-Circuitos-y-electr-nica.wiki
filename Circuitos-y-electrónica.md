@@ -24,6 +24,10 @@
 ![image](https://user-images.githubusercontent.com/71296301/191884465-f04e4468-653a-4f00-8674-76fcf52b3c55.png)
 </div>
 <h2>Parte 1: Determine teóricamente utilizando el teorema de superposición</h2>
+<div align="center">
+
+![image](https://user-images.githubusercontent.com/71296301/191973723-a22d709d-d011-46c1-9272-6c5b68b12a9d.png)
+</div>
 <h2>Parte 2: Validación de resultados por medio de Proteus empleando el teorema de superposición</h2>
             <h3>Corrientes y voltajes de los elementos resistivos</h3>
             <h3>Corrientes de los elementos</h3>
