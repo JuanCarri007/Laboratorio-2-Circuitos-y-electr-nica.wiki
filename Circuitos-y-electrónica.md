@@ -176,8 +176,8 @@
               <ul>Se puede evidenciar que, en la parte práctica y en la simulación de los circuitos realizados, se llega a la hipótesis que, el resultado nos brinda una relación bastante aproximada a la realidad.</ul>
               <ul>Se realizó una discusión de acuerdo a qué tanto podría ser el porcentaje de erros en comparación de lo que se podría evidenciar durante la práctica experimental, por lo que, se llegó a la hipótesis que el porcentaje se encontraría en el rango entre 8% y 10%, esto se debería a que la fuente de voltaje no brinda 5V constante, si no que tiene una varianza de +-0.1 V. Además de esto, también cabe resaltar que se puede presentar errores mínimos en la medición en relación a la variación de la fuente, estado de la protoboard, manipulación de las resistencias por las manos.</ul>
             <h2>Conclusiones y retos</h2>
-            <p>Durante la realización del experimento se pudo concluir que en contrario a lo discutido durante la 
-                simulación, los resultados experimentales no fueron tan disparejos al contrario no se llegó en ningún momento al intervalo nombrado durante la discusión, llegando a tener en su mayoría de datos, un error porcentual entre 0% y 7%.<p>
+            <ul>Durante la realización del experimento se pudo concluir que, en contrario a lo discutido durante la 
+                simulación, los resultados experimentales tuvieron relación a los resultados dados por la simulación. Por lo que, se puede concluir que, la validación de resultados por medio de la simulación se considera un éxito.</ul>
 <p>Los errores de las resistencias medidas se encuentran dentro del rango de tolerancia de las mismas. Por lo cual podemos verificar la calidad de las mismas, sin superar si quiera el 2% de error del 5% de tolerancia dado por los fabricantes.<p>
 <h2>Referencias</h2>
 <ul>[1] C. Alexander y M. Sadiku, Fundamentos de circuitos eléctricos, 5a ed. McGraw Hill, 2013.</ul>
