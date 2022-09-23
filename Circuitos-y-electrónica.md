@@ -163,18 +163,16 @@
 <div align="center">
 
 ![Voltaje de Thévenin](https://user-images.githubusercontent.com/71296301/191880482-cc0b34f0-4eda-401e-975f-ecf73a9a11d9.SVG)
+           <h2>Parte 3: </h2>
+
+![image](https://user-images.githubusercontent.com/93013034/192011946-06ca2cd4-5f2d-4bf7-8734-c527dea4df7e.png)
 </div>
+
 <div align="center">
          <h1>Circuito 3</h1>
 
 ![C3](https://user-images.githubusercontent.com/71296301/191885157-64d837d0-41d8-45ee-9375-e210deacbea6.SVG)
 </div>
-
-</div>
-           <h2>Parte 3: </h2>
-
-![image](https://user-images.githubusercontent.com/93013034/192011946-06ca2cd4-5f2d-4bf7-8734-c527dea4df7e.png)
-<div align="center">
            <h2>Parte 1: Determine teóricamente</h2>
 <h3>1. Respuesta natural del circuito RC</h3>
 
