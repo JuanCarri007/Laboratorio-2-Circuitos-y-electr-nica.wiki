@@ -33,6 +33,7 @@
 
 ![image](https://user-images.githubusercontent.com/71296301/191978531-7f54cbf9-ac3b-46a3-8dd2-a779662b0b03.png)
 <h3>Potencia absorbida por cada uno de los elementos resistivos</h3>
+<h3>La potencia suministrada por la fuente es de 7.127W</h3>
 
 ![image](https://user-images.githubusercontent.com/71296301/191998646-4831b57f-cc23-4107-bcec-504d90e279ef.png)
 </div>
@@ -49,7 +50,7 @@
 
 ![image](https://user-images.githubusercontent.com/71296301/191996700-d50e444a-69eb-4567-8e4a-118c83601b9e.png)
 </div>
-<h3>La potencia suministrada por la fuente es de 14.25W<\h3>
+<h3>La potencia suministrada por la fuente es de 14.25W</h3>
 
 <h2>Parte 2: Validación de resultados por medio de Proteus empleando el teorema de superposición</h2>
             <h3>Corrientes y voltajes de los elementos resistivos</h3>
