@@ -173,7 +173,8 @@
            <h2>Parte 3: Valide su resultado por experimentación</h2>
             <h2>Discusión</h2>
             <p>Durante la elaboración de la práctica 2 de laboratorio, se pudo analizar las siguientes cosas.<p>
-              <ul>Se puede evidenciar que, tanto en la parte práctica como en la simulación de los circuitos realizados, se llega a la hipótesis que, tanto </ul>
+              <ul>Se puede evidenciar que, en la parte práctica y en la simulación de los circuitos realizados, se llega a la hipótesis que, el resultado nos brinda una relación bastante aproximada a la realidad.</ul>
+              <ul>Se realizó una discusión de acuerdo a qué tanto podría ser el porcentaje de erros en comparación de lo que se podría evidenciar durante la práctica experimental, por lo que, se llegó a la hipótesis que el porcentaje se encontraría en el rango entre 8% y 10%, esto se debería a que la fuente de voltaje no brinda 5V constante, si no que tiene una varianza de +-0.1 V. Además de esto, también cabe resaltar que se puede presentar errores mínimos en la medición en relación a la variación de la fuente, estado de la protoboard, manipulación de las resistencias por las manos.</ul>
             <h2>Conclusiones y retos</h2>
             <p>Durante la realización del experimento se pudo concluir que en contrario a lo discutido durante la 
                 simulación, los resultados experimentales no fueron tan disparejos al contrario no se llegó en ningún momento al intervalo nombrado durante la discusión, llegando a tener en su mayoría de datos, un error porcentual entre 0% y 7%.<p>
