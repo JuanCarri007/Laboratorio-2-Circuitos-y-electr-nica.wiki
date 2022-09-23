@@ -89,7 +89,7 @@
            <h2>Parte 1: Determine teóricamente utilizando el teorema de Thévenin y Máxima Transferencia de Potencia </h2>
 <div align="center">
 
-![IMG_20220923_004223](https://user-images.githubusercontent.com/71296301/191960455-d64e518a-8620-4541-9e34-97825904af0c.jpg)
+![Circuito 2](https://user-images.githubusercontent.com/71296301/191964531-1e7da6e6-045d-4c7c-be07-cd50482f4fcb.SVG)
 
 ![IMG_20220923_004143](https://user-images.githubusercontent.com/71296301/191960692-571e0ee1-109e-4be7-9494-50c0e586f17c.jpg)
 
