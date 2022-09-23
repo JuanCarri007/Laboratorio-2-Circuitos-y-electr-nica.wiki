@@ -32,6 +32,9 @@
 ![image](https://user-images.githubusercontent.com/71296301/191983452-4b2ce9ff-40b4-438b-a53a-955b13ba4a5b.png)
 
 ![image](https://user-images.githubusercontent.com/71296301/191978531-7f54cbf9-ac3b-46a3-8dd2-a779662b0b03.png)
+<h3>Potencia absorbida por cada uno de los elementos resistivos</h3>
+
+![image](https://user-images.githubusercontent.com/71296301/191998646-4831b57f-cc23-4107-bcec-504d90e279ef.png)
 </div>
 <h3>Fuente de 8 V</h3>
 <div align="center">
@@ -42,7 +45,7 @@
 <h3>Corrientes y voltajes</h3>
 
 ![image](https://user-images.githubusercontent.com/71296301/191988992-0052a5eb-22d4-4109-a80e-68ad54a37708.png)
-<h3>Potencia absorbida</h3>
+<h3>Potencia absorbida por cada uno de los elementos resistivos</h3>
 
 ![image](https://user-images.githubusercontent.com/71296301/191996700-d50e444a-69eb-4567-8e4a-118c83601b9e.png)
 </div>
