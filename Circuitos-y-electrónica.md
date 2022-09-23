@@ -68,6 +68,22 @@
 
 ![Potencia suministrada circuito 1 2](https://user-images.githubusercontent.com/71296301/191879743-41b32aa6-8b1d-48d1-ad7b-2b2410cb0c24.SVG)
 </div>
+<div align="center">
+         <h1>Circuito 2</h1>
+</div>
+           <h2>Parte 1: Determine teóricamente utilizando el teorema de superposición</h2>
+           <h2>Parte 2: Validación de resultados por medio de Proteus empleando el teorema de Thévenin y Máxima Transferencia de Potencia</h2>
+             <h3>El circuito equivalente Thévenin (Vth y Rth)</h3>
+               <h4>Resistencia de Thévenin</h4>
+<div align="center">
+
+![Resistencia de Thévenin](https://user-images.githubusercontent.com/71296301/191880289-17345f62-fe70-4472-96e3-4214228efe0d.SVG)
+</div>
+              <h4>Voltaje de Thévenin</h4>
+<div align="center">
+
+![Voltaje de Thévenin](https://user-images.githubusercontent.com/71296301/191880482-cc0b34f0-4eda-401e-975f-ecf73a9a11d9.SVG)
+</div>
 <h2>Referencias</h2>
 <ul>[1] C. Alexander y M. Sadiku, Fundamentos de circuitos eléctricos, 5a ed. McGraw Hill, 2013.</ul>
 <ul>[2] J.M.A López King, "Práctica No 2. Superposición, teorema de Thévenin y teorema de máxima transferencia de potencia y circuitos de primer orden RC"</ul>
