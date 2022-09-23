@@ -104,6 +104,9 @@
 ![Potencia suministrada circuito 1 2](https://user-images.githubusercontent.com/71296301/191879743-41b32aa6-8b1d-48d1-ad7b-2b2410cb0c24.SVG)
 </div>
 <h2>Parte 3: Valide sus resultados por experimentación</h2>
+
+![image](https://user-images.githubusercontent.com/93013034/191997379-0280d939-c078-4ce8-a85b-d4064dcae0c8.png)
+![image](https://user-images.githubusercontent.com/93013034/191997480-3f6d3793-23cd-49a9-9c95-90948cc8b40f.png)
 <div align="center">
          <h1>Circuito 2</h1>
 
