@@ -90,6 +90,10 @@
 </div>
            <h2>Parte 1: Determine teóricamente</h2>
            <h2>Parte 2: Valide su resultado por simulación</h2>
+<div align="center">
+
+![Circuito 3](https://user-images.githubusercontent.com/71296301/191882761-98b43647-f94c-4a50-8914-14ba8c46c652.SVG)
+</div>
            <h2>Parte 3: Valide su resultado por experimentación</h2>
 <h2>Referencias</h2>
 <ul>[1] C. Alexander y M. Sadiku, Fundamentos de circuitos eléctricos, 5a ed. McGraw Hill, 2013.</ul>
