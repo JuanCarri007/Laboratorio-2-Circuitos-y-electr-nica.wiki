@@ -68,8 +68,8 @@
 
 ![Potencia suministrada circuito 1 2](https://user-images.githubusercontent.com/71296301/191879743-41b32aa6-8b1d-48d1-ad7b-2b2410cb0c24.SVG)
 </div>
-<div align="center">
 <h2>Parte 3: Valide sus resultados por experimentación</h2>
+<div align="center">
          <h1>Circuito 2</h1>
 </div>
            <h2>Parte 1: Determine teóricamente utilizando el teorema de superposición</h2>
