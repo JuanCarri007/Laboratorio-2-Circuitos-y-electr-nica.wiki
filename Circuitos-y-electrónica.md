@@ -18,6 +18,15 @@
 <p>Figura 2: Teorema de máxima transferencia de potencia</p>
 </div>
             <ul>Circuito de primer orden: Se caracteriza debido a que este es una ecuación diferencial de primer orden. [1]</ul>
+<h2>Parte 1: Determine teóricamente utilizando el teorema de superposición</h2>
+<h2>Parte 2: Validación de resultados por medio de Proteus empleando el teorema de superposición</h2>
+            <h3>Corrientes y voltajes de los elementos resistivos</h3>
+            <h3>Corrientes de los elementos</h3>
+               <h4>Voltaje de 10V</h4>
+<div align="center">
+
+![Voltaje 11](https://user-images.githubusercontent.com/71296301/191877913-378881cf-85a6-4572-8f68-52297aa502ae.SVG)
+</div>
 <h2>Referencias</h2>
 <ul>[1] C. Alexander y M. Sadiku, Fundamentos de circuitos eléctricos, 5a ed. McGraw Hill, 2013.</ul>
 <ul>[2] J.M.A López King, "Práctica No 2. Superposición, teorema de Thévenin y teorema de máxima transferencia de potencia y circuitos de primer orden RC"</ul>
