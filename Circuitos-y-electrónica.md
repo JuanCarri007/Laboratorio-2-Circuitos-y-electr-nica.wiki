@@ -150,7 +150,7 @@
 ![image](https://user-images.githubusercontent.com/93013034/192009679-77317745-2e28-4898-8062-0adb13a5cbeb.png)
 <h2>Parte 3:</h2>
 
-![image](https://user-images.githubusercontent.com/93013034/192009774-6b07bc9a-92e7-4d06-b1fe-3369dd64e0d0.png)
+![image](https://user-images.githubusercontent.com/93013034/192010452-78e98e86-6147-467a-b496-f12d050af38c.png)
 </div>
            <h2>Parte 2: Validación de resultados por medio de Proteus empleando el teorema de Thévenin y Máxima Transferencia de Potencia</h2>
              <h3>El circuito equivalente Thévenin (Vth y Rth)</h3>
