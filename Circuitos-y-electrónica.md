@@ -91,6 +91,8 @@
 </div>
 <div align="center">
          <h1>Circuito 3</h1>
+
+![C3](https://user-images.githubusercontent.com/71296301/191885157-64d837d0-41d8-45ee-9375-e210deacbea6.SVG)
 </div>
            <h2>Parte 1: Determine teóricamente</h2>
            <h2>Parte 2: Valide su resultado por simulación</h2>
