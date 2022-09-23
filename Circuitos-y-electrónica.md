@@ -26,6 +26,8 @@
 <h2>Parte 1: Determine teóricamente utilizando el teorema de superposición</h2>
 <div align="center">
 
+![1111](https://user-images.githubusercontent.com/71296301/191975510-9a92bd43-943a-44c1-82b9-56200b347892.SVG)
+
 ![image](https://user-images.githubusercontent.com/71296301/191973723-a22d709d-d011-46c1-9272-6c5b68b12a9d.png)
 </div>
 <h2>Parte 2: Validación de resultados por medio de Proteus empleando el teorema de superposición</h2>
