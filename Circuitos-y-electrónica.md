@@ -33,6 +33,19 @@
 
 ![image](https://user-images.githubusercontent.com/71296301/191978531-7f54cbf9-ac3b-46a3-8dd2-a779662b0b03.png)
 </div>
+<h3>Fuente de 8 V</h3>
+<div align="center">
+
+![12](https://user-images.githubusercontent.com/71296301/191987118-2f032bec-a8a7-4a98-b869-6653410f065a.SVG)
+
+![image](https://user-images.githubusercontent.com/71296301/191988539-6ebf222d-c681-4cb4-815d-a8b2f7cac65d.png)
+<h3>Corrientes y voltajes</h3>
+
+![image](https://user-images.githubusercontent.com/71296301/191988992-0052a5eb-22d4-4109-a80e-68ad54a37708.png)
+<h3>Potencia absorbida</h3>
+
+![image](https://user-images.githubusercontent.com/71296301/191996700-d50e444a-69eb-4567-8e4a-118c83601b9e.png)
+</div>
 <h2>Parte 2: Validación de resultados por medio de Proteus empleando el teorema de superposición</h2>
             <h3>Corrientes y voltajes de los elementos resistivos</h3>
             <h3>Corrientes de los elementos</h3>
