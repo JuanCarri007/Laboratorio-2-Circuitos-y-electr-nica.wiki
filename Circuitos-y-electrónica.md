@@ -172,6 +172,7 @@
 
 </div>
            <h2>Parte 3: </h2>
+
 ![image](https://user-images.githubusercontent.com/93013034/192011946-06ca2cd4-5f2d-4bf7-8734-c527dea4df7e.png)
 <div align="center">
            <h2>Parte 1: Determine teóricamente</h2>
