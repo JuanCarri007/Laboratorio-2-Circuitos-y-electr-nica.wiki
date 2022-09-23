@@ -35,12 +35,12 @@
                <h4>Corriente de 8V</h4>
 <div align="center">
 
-![Voltaje 2 1](https://user-images.githubusercontent.com/71296301/191878233-9a5499c4-174a-4dab-837e-f6ac7c5df878.SVG)
+![Circuito 1 Bien 2](https://user-images.githubusercontent.com/71296301/191894066-42a8deec-b038-48e6-879e-216be1f189a4.SVG)
 </div>
                <h4>Corrientes con las dos fuentes</h4>
 <div align="center">
 
-![Circuito 1 completo](https://user-images.githubusercontent.com/71296301/191892091-0b041eb3-66f7-4275-b723-011075be4a8d.SVG)
+![Circuito 1 Bien Amp](https://user-images.githubusercontent.com/71296301/191894146-be96a048-c7a7-4140-978a-b99b19bd2ee1.SVG)
 </div>
              <h3>Voltajes de los elementos</h3>
                <h4>Voltaje de 10V</h4>
@@ -51,12 +51,12 @@
                <h4>Voltaje de 8V</h4>
 <div align="center">
 
-![2](https://user-images.githubusercontent.com/71296301/191878655-5963fd7c-9d39-4c33-93f5-790aa4e581f9.SVG)
+![Circuito 1 Bien](https://user-images.githubusercontent.com/71296301/191893917-e18c96de-3ed8-4665-a718-ee64f169baf6.SVG)
 </div>
                <h4>Voltajes con las dos fuentes</h4>
 <div align="center">
 
-![Circuito 1 completo 2](https://user-images.githubusercontent.com/71296301/191892617-24740d3f-1d1d-4e93-a0b4-d747ffb71b40.SVG)
+![Circuito 1 Bien Voltios](https://user-images.githubusercontent.com/71296301/191894331-54a0e778-ff87-4e1e-92c0-b64728d46faf.SVG)
 </div>
              <h3>Potencia absorbida por cada uno de los elementos resistivos</h3>
                <h4>Potencia con la fuente de 10V</h4>
