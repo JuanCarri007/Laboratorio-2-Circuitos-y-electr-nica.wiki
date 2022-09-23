@@ -94,6 +94,7 @@
 ![IMG_20220923_004143](https://user-images.githubusercontent.com/71296301/191960692-571e0ee1-109e-4be7-9494-50c0e586f17c.jpg)
 
 ![IMG_20220923_004205](https://user-images.githubusercontent.com/71296301/191960602-0189d027-9b1f-4b2c-b54f-1aebb6813002.jpg)
+
 </div>
            <h2>Parte 2: Validación de resultados por medio de Proteus empleando el teorema de Thévenin y Máxima Transferencia de Potencia</h2>
              <h3>El circuito equivalente Thévenin (Vth y Rth)</h3>
