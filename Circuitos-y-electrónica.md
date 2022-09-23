@@ -36,6 +36,7 @@
 <div align="center">
 
 ![Circuito 1 Bien 2](https://user-images.githubusercontent.com/71296301/191894066-42a8deec-b038-48e6-879e-216be1f189a4.SVG)
+
 </div>
                <h4>Corrientes con las dos fuentes</h4>
 <div align="center">
