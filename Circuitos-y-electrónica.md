@@ -125,7 +125,6 @@
 <h3>1. Respuesta natural del circuito RC</h3>
 
 ![image](https://user-images.githubusercontent.com/93013034/191968987-a5ba91d8-bd78-44e7-9852-7d1555f76f05.png)
-
            <h2>Parte 2: Valide su resultado por simulación</h2>
 <div align="center">
 
