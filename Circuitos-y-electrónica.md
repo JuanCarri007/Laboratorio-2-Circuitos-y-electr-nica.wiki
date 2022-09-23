@@ -177,10 +177,12 @@
             <p>Durante la elaboración de la práctica 2 de laboratorio, se pudo analizar las siguientes cosas.<p>
               <ul>Se puede evidenciar que, en la parte práctica y en la simulación de los circuitos realizados, se llega a la hipótesis que, el resultado nos brinda una relación bastante aproximada a la realidad.</ul>
               <ul>Se realizó una discusión de acuerdo a qué tanto podría ser el porcentaje de erros en comparación de lo que se podría evidenciar durante la práctica experimental, por lo que, se llegó a la hipótesis que el porcentaje se encontraría en el rango entre 8% y 10%, esto se debería a que la fuente de voltaje no brinda 5V constante, si no que tiene una varianza de +-0.1 V. Además de esto, también cabe resaltar que se puede presentar errores mínimos en la medición en relación a la variación de la fuente, estado de la protoboard, manipulación de las resistencias por las manos.</ul>
-            <h2>Conclusiones y retos</h2>
+            <h2>Conclusiones</h2>
             <ul>Durante la realización del experimento se pudo concluir que, en contrario a lo discutido durante la 
                 simulación, los resultados experimentales tuvieron relación a los resultados dados por la simulación. Por lo que, se puede concluir que, la validación de resultados por medio de la simulación se considera un éxito.</ul>
 <ul>Los errores de las resistencias medidas se encuentran dentro del rango de tolerancia de las mismas. Por lo cual podemos verificar la calidad de las mismas, sin superar si quiera el 2% de error del 5% de tolerancia dado por los fabricantes.</ul>
+            <h2>Retos</h2>
+            <ul>Uno de los retos presentados a lo largo de la realización del laboratorio fue, la implementación de la simulación mediante la plataforma Matlab, además de aprender a implementar la herramienta, la realización de interpretaciones coherentes y su posterior análisis, junto con la concepción de los temas de estudio.</ul>
 <h2>Referencias</h2>
 <ul>[1] C. Alexander y M. Sadiku, Fundamentos de circuitos eléctricos, 5a ed. McGraw Hill, 2013.</ul>
 <ul>[2] J.M.A López King, "Práctica No 2. Superposición, teorema de Thévenin y teorema de máxima transferencia de potencia y circuitos de primer orden RC"</ul>
