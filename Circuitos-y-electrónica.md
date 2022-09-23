@@ -91,6 +91,8 @@
 
 ![Circuito 2](https://user-images.githubusercontent.com/71296301/191964531-1e7da6e6-045d-4c7c-be07-cd50482f4fcb.SVG)
 
+![Captura de pantalla 2022-09-23 080619](https://user-images.githubusercontent.com/71296301/191967083-6d132560-8d47-42af-8f4c-b2c6c966e434.png)
+
 ![IMG_20220923_004143](https://user-images.githubusercontent.com/71296301/191960692-571e0ee1-109e-4be7-9494-50c0e586f17c.jpg)
 
 ![IMG_20220923_004205](https://user-images.githubusercontent.com/71296301/191960602-0189d027-9b1f-4b2c-b54f-1aebb6813002.jpg)
