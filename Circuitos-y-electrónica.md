@@ -74,7 +74,7 @@
 <div align="center">
          <h1>Circuito 2</h1>
 
-![Circuito 3 P](https://user-images.githubusercontent.com/71296301/191884827-b61cfef6-2af7-44df-a848-eda9a1a50e6c.SVG)
+![Circuito 3 P](https://user-images.githubusercontent.com/71296301/191884958-d600fd2f-e7be-4708-abd3-2d0d273886f7.SVG)
 </div>
            <h2>Parte 1: Determine teóricamente utilizando el teorema de superposición</h2>
            <h2>Parte 2: Validación de resultados por medio de Proteus empleando el teorema de Thévenin y Máxima Transferencia de Potencia</h2>
