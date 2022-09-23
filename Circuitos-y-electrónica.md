@@ -24,12 +24,6 @@
 ![image](https://user-images.githubusercontent.com/71296301/191884465-f04e4468-653a-4f00-8674-76fcf52b3c55.png)
 </div>
 <h2>Parte 1: Determine teóricamente utilizando el teorema de superposición</h2>
-<div align="center">
-
-![1111](https://user-images.githubusercontent.com/71296301/191975510-9a92bd43-943a-44c1-82b9-56200b347892.SVG)
-
-![image](https://user-images.githubusercontent.com/71296301/191973723-a22d709d-d011-46c1-9272-6c5b68b12a9d.png)
-</div>
 <h2>Parte 2: Validación de resultados por medio de Proteus empleando el teorema de superposición</h2>
             <h3>Corrientes y voltajes de los elementos resistivos</h3>
             <h3>Corrientes de los elementos</h3>
@@ -109,17 +103,7 @@
 
 ![Circuito](https://user-images.githubusercontent.com/71296301/191969210-f5fa4b48-6be4-413c-8716-f4735861e939.SVG)
 
-![image](https://user-images.githubusercontent.com/71296301/191971149-e56d6b9f-e4b6-4536-842f-dfe525a75d48.png)
-
-![Ultimo2](https://user-images.githubusercontent.com/71296301/191971366-9e8b50a0-cfcc-41b5-82de-faa1940c0f76.SVG)
-
-![image](https://user-images.githubusercontent.com/71296301/191971683-464ee969-a9a5-43a4-83fb-79918589deb8.png)
-
-![Ultimo222](https://user-images.githubusercontent.com/71296301/191971927-5ca503aa-c6ee-4c9a-b874-1c349477407f.SVG)
-
-![image](https://user-images.githubusercontent.com/71296301/191972453-74142975-c160-4f8c-b985-9dd4bc13112e.png)
-
-![image](https://user-images.githubusercontent.com/71296301/191973501-41e75ea6-8fe9-495e-a78b-dc986b851cf5.png)
+![IMG_20220923_004205](https://user-images.githubusercontent.com/71296301/191960602-0189d027-9b1f-4b2c-b54f-1aebb6813002.jpg)
 
 </div>
            <h2>Parte 2: Validación de resultados por medio de Proteus empleando el teorema de Thévenin y Máxima Transferencia de Potencia</h2>
@@ -142,11 +126,11 @@
            <h2>Parte 1: Determine teóricamente</h2>
 <h3>1. Respuesta natural del circuito RC</h3>
 
-![image](https://user-images.githubusercontent.com/93013034/191968987-a5ba91d8-bd78-44e7-9852-7d1555f76f05.png)
            <h2>Parte 2: Valide su resultado por simulación</h2>
 <div align="center">
 
 ![Circuito 3](https://user-images.githubusercontent.com/71296301/191882761-98b43647-f94c-4a50-8914-14ba8c46c652.SVG)
+![image](https://user-images.githubusercontent.com/93013034/191975758-1bf08ad5-a44d-4656-9ff7-781f96b7087a.png)
 </div>
            <h2>Parte 3: Valide su resultado por experimentación</h2>
             <h2>Discusión</h2>
