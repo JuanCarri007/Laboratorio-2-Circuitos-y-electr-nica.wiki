@@ -171,6 +171,8 @@
 ![image](https://user-images.githubusercontent.com/93013034/191975758-1bf08ad5-a44d-4656-9ff7-781f96b7087a.png)
 </div>
            <h2>Parte 3: Valide su resultado por experimentación</h2>
+
+![image](https://user-images.githubusercontent.com/93013034/192005973-86d4ddf2-140a-4bfe-a799-2e48c9151fe9.png)
             <h2>Discusión</h2>
             <p>Durante la elaboración de la práctica 2 de laboratorio, se pudo analizar las siguientes cosas.<p>
               <ul>Se puede evidenciar que, en la parte práctica y en la simulación de los circuitos realizados, se llega a la hipótesis que, el resultado nos brinda una relación bastante aproximada a la realidad.</ul>
