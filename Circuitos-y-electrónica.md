@@ -101,6 +101,8 @@
 
 ![image](https://user-images.githubusercontent.com/71296301/191968652-f9859eb2-5530-4d09-a541-16c99521c17a.png)
 
+![Circuito](https://user-images.githubusercontent.com/71296301/191969210-f5fa4b48-6be4-413c-8716-f4735861e939.SVG)
+
 ![IMG_20220923_004205](https://user-images.githubusercontent.com/71296301/191960602-0189d027-9b1f-4b2c-b54f-1aebb6813002.jpg)
 
 </div>
