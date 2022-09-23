@@ -93,7 +93,13 @@
 
 ![Captura de pantalla 2022-09-23 080619](https://user-images.githubusercontent.com/71296301/191967083-6d132560-8d47-42af-8f4c-b2c6c966e434.png)
 
-![IMG_20220923_004143](https://user-images.githubusercontent.com/71296301/191960692-571e0ee1-109e-4be7-9494-50c0e586f17c.jpg)
+![Circuito 333](https://user-images.githubusercontent.com/71296301/191967645-7edc6116-8d27-4a3d-a68c-dd4bc5fbb5d6.SVG)
+
+![image](https://user-images.githubusercontent.com/71296301/191968005-5ea5dc5e-8ba7-42e6-9a8d-043f772eb2f4.png)
+
+![Circuito](https://user-images.githubusercontent.com/71296301/191968351-a5965e7e-c5ea-4a4e-aa8d-0773d36c437a.SVG)
+
+![image](https://user-images.githubusercontent.com/71296301/191968652-f9859eb2-5530-4d09-a541-16c99521c17a.png)
 
 ![IMG_20220923_004205](https://user-images.githubusercontent.com/71296301/191960602-0189d027-9b1f-4b2c-b54f-1aebb6813002.jpg)
 
