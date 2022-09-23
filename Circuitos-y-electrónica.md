@@ -77,7 +77,7 @@
                <h4>Resistencia de Thévenin</h4>
 <div align="center">
 
-![Resistencia de Thévenin](https://user-images.githubusercontent.com/71296301/191880289-17345f62-fe70-4472-96e3-4214228efe0d.SVG)
+![image](https://user-images.githubusercontent.com/71296301/191880686-9445bad0-9db4-4be9-98b4-4299b6751b09.png)
 </div>
               <h4>Voltaje de Thévenin</h4>
 <div align="center">
