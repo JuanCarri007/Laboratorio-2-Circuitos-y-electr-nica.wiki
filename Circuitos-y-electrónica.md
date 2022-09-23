@@ -57,6 +57,17 @@
 
 ![Potencia circuito 1 2](https://user-images.githubusercontent.com/71296301/191879254-9db47428-966d-47a2-b0ed-31c0f4b68810.SVG)
 </div>
+             <h3>La potencia suministrada por la fuente de tensión</h3>
+               <h4>Potencia suministrada con la fuente de 10V</h4>
+<div align="center">
+
+![Potencia suministrada circuito 1 1](https://user-images.githubusercontent.com/71296301/191879617-c87958fc-181c-4f88-9543-1114aac3bd67.SVG)
+</div>
+               <h4>Potencia suministrada con la fuente de 8V</h4>
+<div align="center">
+
+![Potencia suministrada circuito 1 2](https://user-images.githubusercontent.com/71296301/191879743-41b32aa6-8b1d-48d1-ad7b-2b2410cb0c24.SVG)
+</div>
 <h2>Referencias</h2>
 <ul>[1] C. Alexander y M. Sadiku, Fundamentos de circuitos eléctricos, 5a ed. McGraw Hill, 2013.</ul>
 <ul>[2] J.M.A López King, "Práctica No 2. Superposición, teorema de Thévenin y teorema de máxima transferencia de potencia y circuitos de primer orden RC"</ul>
