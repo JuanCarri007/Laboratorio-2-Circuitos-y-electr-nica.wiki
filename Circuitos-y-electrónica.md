@@ -113,7 +113,15 @@
 
 ![Circuito](https://user-images.githubusercontent.com/71296301/191969210-f5fa4b48-6be4-413c-8716-f4735861e939.SVG)
 
-![IMG_20220923_004205](https://user-images.githubusercontent.com/71296301/191960602-0189d027-9b1f-4b2c-b54f-1aebb6813002.jpg)
+![image](https://user-images.githubusercontent.com/71296301/191984737-99e7e122-d6bc-41ba-b6d0-60c90ec44605.png)
+
+![Ultimo222](https://user-images.githubusercontent.com/71296301/191985028-bf8457fc-3849-4c7c-ba62-fc3ca47d9311.SVG)
+
+![image](https://user-images.githubusercontent.com/71296301/191985134-9bbde182-1f9c-4efe-b9b9-05ed48884605.png)
+
+![Ultimo222](https://user-images.githubusercontent.com/71296301/191985681-855ab53f-e832-45a5-a047-d19e5f286741.SVG)
+
+![image](https://user-images.githubusercontent.com/71296301/191985826-6806ee36-eaf9-4380-8f16-3703f42adfde.png)
 
 </div>
            <h2>Parte 2: Validación de resultados por medio de Proteus empleando el teorema de Thévenin y Máxima Transferencia de Potencia</h2>
