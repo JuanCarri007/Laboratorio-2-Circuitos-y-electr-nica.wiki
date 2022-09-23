@@ -22,12 +22,12 @@
 <h2>Parte 2: Validación de resultados por medio de Proteus empleando el teorema de superposición</h2>
             <h3>Corrientes y voltajes de los elementos resistivos</h3>
             <h3>Corrientes de los elementos</h3>
-               <h4>Voltaje de 10V</h4>
+               <h4>Corriente de 10V</h4>
 <div align="center">
 
 ![Voltaje 11](https://user-images.githubusercontent.com/71296301/191877913-378881cf-85a6-4572-8f68-52297aa502ae.SVG)
 </div>
-               <h4>Voltaje de 8V</h4>
+               <h4>Corriente de 8V</h4>
 <div align="center">
 
 ![Voltaje 2 1](https://user-images.githubusercontent.com/71296301/191878233-9a5499c4-174a-4dab-837e-f6ac7c5df878.SVG)
