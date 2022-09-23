@@ -32,6 +32,17 @@
 
 ![Voltaje 2 1](https://user-images.githubusercontent.com/71296301/191878233-9a5499c4-174a-4dab-837e-f6ac7c5df878.SVG)
 </div>
+             <h3>Voltajes de los elementos</h3>
+               <h4>Voltaje de 10V</h4>
+<div align="center">
+
+![1](https://user-images.githubusercontent.com/71296301/191878588-8188019c-645f-4ea0-810a-69c0e321db3a.SVG)
+</div>
+               <h4>Voltaje de 8V</h4>
+<div align="center">
+
+![2](https://user-images.githubusercontent.com/71296301/191878655-5963fd7c-9d39-4c33-93f5-790aa4e581f9.SVG)
+</div>
 <h2>Referencias</h2>
 <ul>[1] C. Alexander y M. Sadiku, Fundamentos de circuitos eléctricos, 5a ed. McGraw Hill, 2013.</ul>
 <ul>[2] J.M.A López King, "Práctica No 2. Superposición, teorema de Thévenin y teorema de máxima transferencia de potencia y circuitos de primer orden RC"</ul>
