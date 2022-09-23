@@ -49,6 +49,8 @@
 
 ![image](https://user-images.githubusercontent.com/71296301/191996700-d50e444a-69eb-4567-8e4a-118c83601b9e.png)
 </div>
+<h3>La potencia suministrada por la fuente es de 14.25W<\h3>
+
 <h2>Parte 2: Validación de resultados por medio de Proteus empleando el teorema de superposición</h2>
             <h3>Corrientes y voltajes de los elementos resistivos</h3>
             <h3>Corrientes de los elementos</h3>
