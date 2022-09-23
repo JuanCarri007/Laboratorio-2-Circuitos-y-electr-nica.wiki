@@ -18,6 +18,9 @@
 <p>Figura 2: Teorema de máxima transferencia de potencia</p>
 </div>
             <ul>Circuito de primer orden: Se caracteriza debido a que este es una ecuación diferencial de primer orden. [1]</ul>
+<div align="center">
+         <h1>Circuito 1</h1>
+</div>
 <h2>Parte 1: Determine teóricamente utilizando el teorema de superposición</h2>
 <h2>Parte 2: Validación de resultados por medio de Proteus empleando el teorema de superposición</h2>
             <h3>Corrientes y voltajes de los elementos resistivos</h3>
